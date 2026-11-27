@@ -1,0 +1,25 @@
+{
+  "name": "@dynonode/eu-ai-act-art50-c2pa-inspector",
+  "version": "1.0.0",
+  "description": "Zero-dependency EU AI Act Article 50, C2PA provenance & WCAG 2.2 AA DOM inspector CLI.",
+  "type": "module",
+  "bin": {
+    "eu-ai-act-check": "./bin/inspect.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://aiact.dynonode.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toxicdreamsnederland/eu-ai-act-art50-c2pa-inspector.git"
+  },
+  "keywords": [
+    "eu-ai-act",
+    "article-50",
+    "c2pa",
+    "wcag",
+    "eaa",
+    "accessibility",
+    "compliance",
+    "mcp"
+  ]
+}
